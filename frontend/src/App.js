@@ -51,13 +51,8 @@ import ForgotPassword
 import ResetPassword
     from "./pages/auth/ResetPassword";
 
-
-/* =====================================================
-   UNAUTHORIZED
-===================================================== */
-
-import Unauthorized
-    from "./pages/Unauthorized";
+import Home
+    from "./pages/public/Home";
 
 
 /* =====================================================
@@ -317,53 +312,34 @@ function App() {
                     <Routes>
 
 
-                        {/* =================================================
-                            PUBLIC AUTH ROUTES
-                        ================================================= */}
+                        {/* =========================================
+    PUBLIC WEBSITE & AUTH ROUTES
+========================================= */}
 
-                        <Route
-                            path="/"
-                            element={
-                                <Login />
-                            }
-                        />
+<Route
+    path="/"
+    element={<Home />}
+/>
 
+<Route
+    path="/login"
+    element={<Login />}
+/>
 
-                        <Route
-                            path="/register"
-                            element={
-                                <Register />
-                            }
-                        />
+<Route
+    path="/register"
+    element={<Register />}
+/>
 
+<Route
+    path="/forgot-password"
+    element={<ForgotPassword />}
+/>
 
-                        <Route
-                            path="/forgot-password"
-                            element={
-                                <ForgotPassword />
-                            }
-                        />
-
-
-                        <Route
-                            path="/reset-password"
-                            element={
-                                <ResetPassword />
-                            }
-                        />
-
-
-                        {/* =================================================
-                            UNAUTHORIZED
-                        ================================================= */}
-
-                        <Route
-                            path="/unauthorized"
-                            element={
-                                <Unauthorized />
-                            }
-                        />
-
+<Route
+    path="/reset-password"
+    element={<ResetPassword />}
+/>
 
                         {/* =================================================
                             ADMIN ROUTES

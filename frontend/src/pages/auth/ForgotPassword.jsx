@@ -4,6 +4,7 @@ import { useNavigate } from "react-router-dom";
 import api from "../../services/api";
 
 import "../../styles/auth.css";
+import PublicNavbar from "../../components/common/PublicNavbar";
 
 
 function ForgotPassword() {
@@ -201,6 +202,8 @@ function ForgotPassword() {
     // =========================================
 
     return (
+    <>
+        <PublicNavbar />
 
         <div className="auth-page">
 
@@ -379,7 +382,7 @@ function ForgotPassword() {
                             "resetToken"
                         );
 
-                        navigate("/");
+                        navigate("/login");
 
                     }}
                 >
@@ -413,6 +416,8 @@ function ForgotPassword() {
             </div>
 
         </div>
+
+        </>
 
     );
 
