@@ -1063,7 +1063,7 @@ All project screenshots are stored in the `screenshots` folder.
 
 ## 🔐 Authentication Screens
 
-### 1. Login Page
+### 1. Home Page
 
 ![Hospital Home Page](./screenshots/01-Home_Page.jpeg)
 
@@ -1071,11 +1071,11 @@ All project screenshots are stored in the `screenshots` folder.
 
 ![Hospital Create Account](./screenshots/02-Register_Page.jpeg)
 
-### 3. Forgot Password
+### 3. Login Page
 
 ![Hospital Login Password](./screenshots/03-Login_Page.jpeg)
 
-### 4. Update Password
+### 4. Forgot Password
 
 ![Hospital Forgot Password](./screenshots/04-Forgot_Password.jpeg)
 
