@@ -1,8 +1,14 @@
-# 🏥 Hospital Management System
+# 🏥 HealthCare - Hospital Management System
 
 A modern full-stack **Hospital Management System** that helps hospitals manage patients, doctors, departments, appointments, prescriptions, medicines, billing, reports, and emergency services through a centralized web application.
 
 The system provides separate portals for **Admin, Doctor, and Patient** users with secure JWT-based authentication and role-based access control.
+
+---
+
+## 🌐 Live Project
+
+[HealthCare](https://mv-hospital.vercel.app)
 
 ---
 
